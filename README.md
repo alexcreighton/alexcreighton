@@ -1,16 +1,25 @@
-## Hi there 👋
+# Alex Creighton
+Data & Reporting Analyst | Analytics & Automation Engineer
 
-<!--
-**alexcreighton/alexcreighton** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build analytics pipelines, reporting workflows, and data automation solutions using Python, SQL, and Tableau.
 
-Here are some ideas to get you started:
+## Core Skills
+- Python (Pandas, NumPy)
+- SQL analytics & transformations
+- Data automation & validation pipelines
+- Reporting & dashboard analytics
+- Statistical modeling in R
+- Reproducible analytics workflows
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured Projects
+🔹 Automated data validation pipelines  
+🔹 Reporting automation scripts  
+🔹 Analytical modeling notebooks  
+
+## Experience Highlights
+- Automated recurring reporting workflows reducing manual data processing
+- Built SQL pipelines supporting business intelligence dashboards
+- Developed data validation and categorization automation scripts
+
+## Contact
+LinkedIn: <https://www.linkedin.com/in/alex-creighton-/>
